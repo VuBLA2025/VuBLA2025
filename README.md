@@ -2,9 +2,9 @@
 
 # Vũ (VuBLA)
 
-**Java & COBOL Developer @ FPT Software · Builder of AI Micro-Tools, Real-Time Interactive Systems & Automation Pipelines**
+**Java Backend Developer @ FPT Software · Builder of AI Micro-Tools, Real-Time Interactive Systems & Automation Pipelines**
 
-![Role](https://img.shields.io/badge/Developer-Java_%26_COBOL-0f172a?style=flat-square&logo=openjdk&logoColor=f89820)
+![Role](https://img.shields.io/badge/Java_Developer-Java_8%2B_%C2%B7_Spring_Boot-0f172a?style=flat-square&logo=openjdk&logoColor=f89820)
 ![Company](https://img.shields.io/badge/FPT_Software-Present-f37021?style=flat-square)
 
 [![AIPick Tech](https://img.shields.io/badge/aipick.tech-Live_LLM_Radar-0f172a?style=flat-square&logo=cloudflare&logoColor=f59e0b)](https://aipick.tech)
@@ -16,11 +16,13 @@
 
 ---
 
-### 👨‍💻 Giới thiệu & Kinh nghiệm
+### 👨‍💻 Giới thiệu & Kinh nghiệm Java Backend
 
-- 💼 **Hiện tại**: **Java & COBOL Developer** tại **FPT Software** *(tới hiện tại)* — phát triển, bảo trì và vận hành các hệ thống phần mềm doanh nghiệp trên nền tảng Java và COBOL.
-- 🚀 **Dự án cá nhân**: Xây dựng hệ sinh thái **AI Micro-Tools**, **Automation Pipelines**, công cụ **Desktop / Android TV** và chuỗi **game tương tác TikTok LIVE thời gian thực**.
-- 🎯 **Trọng tâm**: Kết hợp tư duy hệ thống chặt chẽ từ mảng **Java / COBOL** doanh nghiệp với tốc độ triển khai sản phẩm trên **Web / Edge / AI**.
+- 💼 **Hiện tại**: **Java Backend Developer** tại **FPT Software** *(tới hiện tại)* — tham gia thiết kế, phát triển và vận hành các hệ thống phần mềm doanh nghiệp quy mô lớn với hệ sinh thái **Java (từ Java 8 đến Java 17/21)** & **Spring Boot**.
+- ☕ **Kiến trúc & Phát triển dịch vụ**: Xây dựng RESTful APIs, Microservices và các luồng **Batch Processing** bằng **Spring Boot**, **Spring Security**, **Spring Data JPA / Hibernate**, **MyBatis** và **Spring Batch**; có kinh nghiệm bảo trì và nâng cấp (migration) hệ thống lõi từ **Java 8** lên các phiên bản LTS mới hơn.
+- 🗄️ **Cơ sở dữ liệu & Tối ưu hiệu năng SQL**: Làm việc chuyên sâu với **PostgreSQL**, **IBM DB2** và **MySQL** — thiết kế schema, viết truy vấn phức tạp, phân tích execution plan, đánh index, xử lý transaction/concurrency và tối ưu truy vấn cho bảng dữ liệu lớn.
+- 📨 **Xử lý bất đồng bộ & Hệ thống phân tán**: Thiết kế luồng giao tiếp hướng sự kiện (Event-Driven) bằng **RabbitMQ** (exchange/queue routing, retry, Dead-Letter Queue, đảm bảo idempotency), kết hợp **Redis** caching và **Docker / CI-CD** giúp hệ thống chịu tải ổn định.
+- 🚀 **Dự án cá nhân**: Ngoài giờ làm việc với Java Enterprise, mình xây dựng hệ sinh thái **AI Micro-Tools**, **Automation Pipelines**, ứng dụng **Desktop / Android TV** và chuỗi **game tương tác TikTok LIVE thời gian thực**.
 
 ---
 
@@ -71,11 +73,13 @@ Chuỗi ứng dụng tương tác thời gian thực kết nối trực tiếp p
 ### ⚙️ Hạ tầng & Công nghệ sử dụng
 
 ```text
-Languages   : Java, COBOL, TypeScript, JavaScript (Node.js >= 22), Python, Kotlin, SQL, PowerShell
-Backend/Web : Spring Boot, Hono, Next.js (App Router), React, Three.js, Socket.IO, Drizzle ORM, Tailwind CSS
+Languages   : Java (8 / 11 / 17 / 21), TypeScript, JavaScript (Node.js >= 22), Python, Kotlin, SQL, PowerShell
+Java Stack  : Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, MyBatis, Spring Batch, Maven/Gradle
+Data & MQ   : PostgreSQL, IBM DB2, MySQL, RabbitMQ, Redis, SQLite, Drizzle ORM
+Web & API   : Hono, Next.js (App Router), React, Three.js, Socket.IO, Tailwind CSS
 AI & Media  : Gemini API (google-genai), OpenRouter, Edge TTS, FFmpeg, Playwright
 Mobile/Desk : Android TV (Media3 ExoPlayer), ADB over TCP/IP, Frida, Tkinter
-Infra/Edge  : Cloudflare Workers & KV, Dokploy, Docker Compose, Ubuntu VPS, GitHub Actions, Vercel
+Infra/Edge  : Docker, Docker Compose, GitHub Actions, Cloudflare Workers & KV, Dokploy, Ubuntu VPS, Vercel
 ```
 
 ---
