@@ -2,7 +2,10 @@
 
 # Vũ (VuBLA)
 
-**Builder — AI Micro-Tools, Real-Time Interactive Systems & Automation Pipelines**
+**Java & COBOL Developer @ FPT Software · Builder of AI Micro-Tools, Real-Time Interactive Systems & Automation Pipelines**
+
+![Role](https://img.shields.io/badge/Developer-Java_%26_COBOL-0f172a?style=flat-square&logo=openjdk&logoColor=f89820)
+![Company](https://img.shields.io/badge/FPT_Software-Present-f37021?style=flat-square)
 
 [![AIPick Tech](https://img.shields.io/badge/aipick.tech-Live_LLM_Radar-0f172a?style=flat-square&logo=cloudflare&logoColor=f59e0b)](https://aipick.tech)
 [![Bla AI Tools](https://img.shields.io/badge/tools.bla.io.vn-Creator_Toolkit-1e293b?style=flat-square&logo=googlechrome&logoColor=38bdf8)](https://tools.bla.io.vn)
@@ -10,6 +13,14 @@
 [![Telegram](https://img.shields.io/badge/Telegram-@vubla1205-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/vubla1205)
 
 </div>
+
+---
+
+### 👨‍💻 Giới thiệu & Kinh nghiệm
+
+- 💼 **Hiện tại**: **Java & COBOL Developer** tại **FPT Software** *(tới hiện tại)* — phát triển, bảo trì và vận hành các hệ thống phần mềm doanh nghiệp trên nền tảng Java và COBOL.
+- 🚀 **Dự án cá nhân**: Xây dựng hệ sinh thái **AI Micro-Tools**, **Automation Pipelines**, công cụ **Desktop / Android TV** và chuỗi **game tương tác TikTok LIVE thời gian thực**.
+- 🎯 **Trọng tâm**: Kết hợp tư duy hệ thống chặt chẽ từ mảng **Java / COBOL** doanh nghiệp với tốc độ triển khai sản phẩm trên **Web / Edge / AI**.
 
 ---
 
@@ -60,8 +71,8 @@ Chuỗi ứng dụng tương tác thời gian thực kết nối trực tiếp p
 ### ⚙️ Hạ tầng & Công nghệ sử dụng
 
 ```text
-Languages   : TypeScript, JavaScript (Node.js >= 22), Python, Kotlin, SQL, PowerShell
-Web & API   : Hono, Next.js (App Router), React, Three.js, Socket.IO, Drizzle ORM, Tailwind CSS
+Languages   : Java, COBOL, TypeScript, JavaScript (Node.js >= 22), Python, Kotlin, SQL, PowerShell
+Backend/Web : Spring Boot, Hono, Next.js (App Router), React, Three.js, Socket.IO, Drizzle ORM, Tailwind CSS
 AI & Media  : Gemini API (google-genai), OpenRouter, Edge TTS, FFmpeg, Playwright
 Mobile/Desk : Android TV (Media3 ExoPlayer), ADB over TCP/IP, Frida, Tkinter
 Infra/Edge  : Cloudflare Workers & KV, Dokploy, Docker Compose, Ubuntu VPS, GitHub Actions, Vercel
